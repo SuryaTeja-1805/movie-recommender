@@ -1,0 +1,7 @@
+﻿venv/
+__pycache__/
+*.pyc
+films_output.json
+films_enriched.json
+checkpoint.json
+results.csv

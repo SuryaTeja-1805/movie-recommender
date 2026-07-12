@@ -1,0 +1,93 @@
+show_id,type,title,director,country,release_year,rating,duration,genre,platform,imdb_rating
+s1,TV Show,Midnight Horizon,Carlos Mendez,Australia,2005,PG,5 Seasons,Crime,Hulu,6.2
+s2,Movie,The Circle,James Whitfield,Australia,2007,TV-PG,107 min,Thriller,Hulu,6.2
+s3,Movie,Wild Storm,Priya Nair,South Korea,2005,TV-14,100 min,Comedy,Netflix,8.1
+s4,Movie,Lost Harbor,Liam O'Brien,India,2016,TV-PG,124 min,Comedy,HBO Max,7.7
+s5,Movie,Silent Shadow,Carlos Mendez,South Korea,2016,TV-MA,153 min,Comedy,Prime Video,6.0
+s6,TV Show,Frozen Legacy,,Canada,2017,R,5 Seasons,Animation,Disney+,7.1
+s7,TV Show,Hidden Legacy,Aisha Khan,Spain,2007,TV-MA,3 Seasons,Animation,HBO Max,7.4
+s8,Movie,Lost Machine,Daniel Kim,Japan,2015,PG,87 min,Thriller,HBO Max,6.1
+s9,TV Show,Burning Harbor,Priya Nair,Japan,2015,PG-13,4 Seasons,Thriller,HBO Max,7.9
+s10,Movie,Burning River,James Whitfield,United Kingdom,2023,TV-Y,134 min,Comedy,Netflix,8.9
+s11,TV Show,Secret Promise,Daniel Kim,Spain,2009,TV-Y,3 Seasons,Fantasy,Disney+,8.4
+s12,TV Show,Last Machine,Marco Silva,Japan,2005,TV-PG,2 Seasons,Action,Hulu,8.0
+s13,Movie,Broken Garden,Grace Okafor,Australia,2013,R,144 min,Action,Disney+,8.3
+s14,TV Show,Rising Kingdom,Marco Silva,Canada,2022,TV-MA,1 Seasons,Thriller,Netflix,7.7
+s15,Movie,Rising Promise,Rahul Verma,Australia,2023,PG-13,90 min,Action,Hulu,5.6
+s16,TV Show,Secret Journey,Tom Becker,Australia,2010,R,5 Seasons,Adventure,Disney+,7.4
+s17,Movie,Distant Horizon,James Whitfield,South Korea,2016,PG,136 min,Horror,Netflix,8.9
+s18,Movie,Hidden Promise,Tom Becker,United States,2012,TV-14,155 min,Comedy,HBO Max,6.1
+s19,Movie,Rising Whisper,Rahul Verma,France,2020,TV-PG,107 min,Thriller,Netflix,7.4
+s20,Movie,Distant Shadow,Carlos Mendez,India,2018,G,125 min,Documentary,Disney+,6.9
+s21,TV Show,Distant Empire,Daniel Kim,United Kingdom,2008,TV-MA,4 Seasons,Sci-Fi,Prime Video,6.0
+s22,TV Show,Broken Shadow,Carlos Mendez,Australia,2007,G,8 Seasons,Comedy,Prime Video,8.5
+s23,Movie,Burning Shadow,Priya Nair,,2020,G,141 min,Documentary,Disney+,6.1
+s24,TV Show,Rising Empire,James Whitfield,Japan,2019,R,5 Seasons,Drama,HBO Max,6.9
+s25,TV Show,Rising Voyage,Tom Becker,Australia,2006,PG-13,6 Seasons,Drama,HBO Max,5.4
+s26,Movie,Hidden Crown,Marco Silva,Germany,2010,R,88 min,Crime,HBO Max,7.6
+s27,Movie,Crimson Machine,James Whitfield,Japan,2007,TV-PG,133 min,Action,Disney+,7.9
+s28,Movie,Broken Promise,Liam O'Brien,South Korea,2007,TV-MA,81 min,Action,Disney+,7.1
+s29,TV Show,Distant Circle,Emma Larsson,Japan,2012,G,6 Seasons,Animation,HBO Max,6.4
+s30,Movie,Broken Circle,Priya Nair,Japan,2008,TV-MA,97 min,Crime,Prime Video,6.3
+s31,TV Show,Last Shadow,Marco Silva,Spain,2011,TV-MA,5 Seasons,Drama,Netflix,7.3
+s32,Movie,Golden Harbor,Liam O'Brien,Spain,2009,G,161 min,Comedy,Netflix,9.2
+s33,TV Show,Midnight Signal,Priya Nair,United States,2009,TV-MA,1 Seasons,Horror,Netflix,8.6
+s34,TV Show,Frozen Circle,Tom Becker,Spain,2011,PG-13,4 Seasons,Thriller,Prime Video,7.9
+s35,TV Show,Wild Signal,Rahul Verma,South Korea,2010,TV-MA,7 Seasons,Action,Netflix,5.3
+s36,Movie,Distant River,Yuki Tanaka,South Korea,2006,R,140 min,Drama,Prime Video,6.1
+s37,Movie,Last River,Carlos Mendez,Australia,2013,TV-PG,88 min,Animation,HBO Max,9.2
+s38,Movie,Last Legacy,Nadia Petrova,Japan,2005,G,94 min,Comedy,HBO Max,8.8
+s39,Movie,Broken Crown,Tom Becker,Germany,2015,R,135 min,Romance,Netflix,7.7
+s40,TV Show,Silent Machine,Nadia Petrova,Canada,2005,PG,4 Seasons,Adventure,Disney+,6.7
+s41,Movie,Eternal Circle,Priya Nair,South Korea,2018,TV-PG,121 min,Animation,Hulu,
+s42,TV Show,The Garden,Yuki Tanaka,South Korea,2010,TV-PG,5 Seasons,Crime,HBO Max,6.9
+s43,TV Show,Crimson Voyage,Aisha Khan,United Kingdom,2019,PG,8 Seasons,Romance,HBO Max,7.0
+s44,TV Show,Hidden Garden,James Whitfield,South Korea,2015,PG-13,2 Seasons,Drama,Netflix,8.6
+s45,Movie,Silent Harbor,Daniel Kim,Germany,2020,R,158 min,Adventure,Hulu,8.7
+s46,Movie,The Horizon,Rahul Verma,Spain,2012,R,98 min,Action,HBO Max,7.9
+s47,Movie,Broken Harbor,Priya Nair,France,2022,TV-14,111 min,Sci-Fi,HBO Max,9.0
+s48,TV Show,Distant Legacy,Emma Larsson,France,2021,TV-Y,7 Seasons,Romance,Prime Video,8.6
+s49,TV Show,Last Harbor,Marco Silva,Japan,2013,R,8 Seasons,Romance,Disney+,7.8
+s50,Movie,Midnight Journey,Marco Silva,Spain,2022,TV-PG,90 min,Horror,HBO Max,5.8
+s51,Movie,Burning Kingdom,Grace Okafor,Germany,2006,TV-PG,106 min,Sci-Fi,Netflix,8.6
+s52,TV Show,Secret Circle,Emma Larsson,Australia,2014,R,7 Seasons,Sci-Fi,Prime Video,8.7
+s53,Movie,Burning Legacy,Grace Okafor,France,2020,PG-13,83 min,Crime,HBO Max,6.8
+s54,Movie,The Promise,Carlos Mendez,Spain,2017,PG-13,155 min,Sci-Fi,Prime Video,7.5
+s55,Movie,Wild Machine,Rahul Verma,Spain,2017,TV-MA,121 min,Documentary,Disney+,6.1
+s56,TV Show,Lost River,James Whitfield,India,2020,G,1 Seasons,Drama,Prime Video,8.3
+s57,Movie,Midnight Echo,Carlos Mendez,India,2005,R,159 min,Sci-Fi,Disney+,5.8
+s58,TV Show,Golden Garden,Marco Silva,Germany,2010,G,2 Seasons,Romance,HBO Max,8.4
+s59,TV Show,Crimson Promise,Nadia Petrova,South Korea,2017,PG,7 Seasons,Adventure,Disney+,9.1
+s60,TV Show,Secret River,Marco Silva,Australia,2008,TV-14,1 Seasons,Drama,Hulu,6.6
+s61,TV Show,Secret Legacy,Emma Larsson,Australia,2008,TV-MA,7 Seasons,Crime,HBO Max,9.1
+s62,TV Show,Hidden Harbor,Nadia Petrova,Germany,2019,TV-PG,7 Seasons,Horror,Netflix,8.6
+s63,Movie,Frozen Storm,Sofia Rossi,Japan,2015,TV-MA,103 min,Fantasy,Netflix,7.2
+s64,Movie,Secret Echo,Liam O'Brien,South Korea,2011,TV-Y,90 min,Animation,Hulu,6.2
+s65,Movie,Burning Whisper,Yuki Tanaka,Germany,2005,TV-14,91 min,Sci-Fi,HBO Max,6.4
+s66,Movie,Frozen Harbor,Yuki Tanaka,Japan,2018,TV-MA,175 min,Thriller,Netflix,7.5
+s67,TV Show,Golden Journey,James Whitfield,France,2015,TV-MA,2 Seasons,Adventure,HBO Max,8.2
+s68,TV Show,Crimson Garden,James Whitfield,Canada,2021,PG-13,5 Seasons,Romance,Netflix,9.2
+s69,TV Show,Lost Circle,Yuki Tanaka,United Kingdom,2009,TV-Y,5 Seasons,Comedy,Netflix,5.4
+s70,Movie,Golden Shadow,Yuki Tanaka,France,2020,PG,141 min,Comedy,Hulu,7.0
+s71,Movie,Midnight Empire,Rahul Verma,Germany,2023,TV-MA,160 min,Comedy,Prime Video,8.0
+s72,Movie,Hidden Voyage,Daniel Kim,France,2018,TV-Y,157 min,Romance,HBO Max,7.6
+s73,TV Show,Broken Journey,Carlos Mendez,South Korea,2014,TV-MA,1 Seasons,Animation,Netflix,7.7
+s74,Movie,The Signal,Aisha Khan,Germany,2010,TV-Y,150 min,Romance,Netflix,5.5
+s75,Movie,Silent Whisper,Tom Becker,Japan,2014,R,169 min,Documentary,Netflix,8.7
+s76,Movie,Eternal Harbor,Marco Silva,France,2009,TV-MA,114 min,Adventure,Hulu,8.6
+s77,TV Show,Lost Signal,Emma Larsson,Canada,2021,TV-MA,8 Seasons,Drama,Netflix,7.0
+s78,Movie,Golden Echo,Liam O'Brien,France,2023,TV-MA,155 min,Action,HBO Max,9.1
+s79,Movie,Secret Machine,Sofia Rossi,India,2020,PG-13,91 min,Horror,Hulu,7.1
+s80,TV Show,Distant Signal,Ava Chen,South Korea,2014,TV-14,7 Seasons,Crime,Hulu,8.5
+s81,TV Show,Midnight Garden,Aisha Khan,France,2006,PG,4 Seasons,Drama,HBO Max,6.3
+s82,TV Show,Hidden Horizon,Aisha Khan,India,2010,PG-13,5 Seasons,Sci-Fi,Disney+,7.5
+s83,Movie,Midnight Crown,James Whitfield,Germany,2013,PG-13,133 min,Comedy,Disney+,8.6
+s84,TV Show,Last Kingdom,Yuki Tanaka,Japan,2018,TV-Y,6 Seasons,Action,Hulu,9.0
+s85,Movie,Wild Journey,Emma Larsson,South Korea,2016,TV-PG,122 min,Thriller,Hulu,7.5
+s86,Movie,Burning Crown,Carlos Mendez,United Kingdom,2020,TV-Y,170 min,Drama,Prime Video,8.9
+s87,Movie,Distant Kingdom,Emma Larsson,United Kingdom,2023,TV-PG,122 min,Animation,Prime Video,8.8
+s88,Movie,Burning Promise,Grace Okafor,Canada,2013,TV-PG,123 min,Horror,Hulu,7.8
+s89,TV Show,Eternal Whisper,Emma Larsson,India,2006,TV-PG,2 Seasons,Comedy,Netflix,6.2
+s90,Movie,Lost Garden,Sofia Rossi,Canada,2014,TV-PG,83 min,Action,Prime Video,5.4
+s4,Movie,Lost Harbor,Liam O'Brien,India,2016,TV-PG,124 min,Comedy,HBO Max,7.7
+s18,Movie,Hidden Promise,Tom Becker,United States,2012,TV-14,155 min,Comedy,HBO Max,6.1

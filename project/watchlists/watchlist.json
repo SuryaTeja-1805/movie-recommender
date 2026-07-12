@@ -1,0 +1,14 @@
+[
+  {
+    "title":"The Matrix",
+    "type":"Movie",
+    "genre":"Sci-Fi",
+    "platform":"HBO Max"
+  },
+  {
+    "title":"Planet Earth",
+    "type":"TV Show",
+    "genre":"Documentary",
+    "platform":"Netflix"
+  }
+]

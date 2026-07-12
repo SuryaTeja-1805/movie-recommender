@@ -1,0 +1,253 @@
+show_id,title,type,genre,platform,language,country,release_year,rating,duration,imdb_rating
+s1,Silent Circle,TV Show,Comedy,Disney+,English,United States,2020,TV-MA,1 Seasons,5.9
+s2,Secret Shadow,Movie,Musical,Netflix,Hindi,Spain,2010,TV-14,115 min,9.2
+s3,Lost Circle,Movie,Musical,Sony LIV,Hindi,India,2009,TV-MA,113 min,5.5
+s4,Shattered Throne,Movie,Animation,Disney+,English,United States,2013,U/A 7+,98 min,7.5
+s5,Distant Throne,Movie,Sci-Fi,Sony LIV,Hindi,India,2021,U/A 13+,125 min,8.1
+s6,Rising Machine,Movie,Adventure,Prime Video,Hindi,India,2017,U/A 7+,152 min,5.5
+s7,Rising Signal,Movie,Drama,JioHotstar,Kannada,India,2018,TV-MA,104 min,7.5
+s8,Rising Throne,Movie,Mythology,Disney+,English,India,2019,A,161 min,7.1
+s9,Shattered Ember,Movie,Musical,ZEE5,Telugu,India,2017,PG,167 min,5.1
+s10,Lost Journey,Movie,Mythology,JioHotstar,Hindi,India,2011,PG-13,148 min,6.7
+s11,Royal Storm,Movie,Action,JioHotstar,English,United States,2022,A,136 min,8.1
+s12,Midnight Promise,TV Show,Action,Disney+,English,United States,2020,U,4 Seasons,7.1
+s13,Midnight Signal,Movie,Fantasy,Sony LIV,Hindi,India,2017,U/A 13+,85 min,8.0
+s14,Royal Crown,TV Show,Documentary,Sony LIV,Hindi,India,2009,PG-13,8 Seasons,5.3
+s15,Broken Machine,TV Show,Crime,Netflix,English,United States,2022,U/A 13+,3 Seasons,7.4
+s16,Velvet Crown,TV Show,Action,Disney+,Hindi,India,2010,TV-14,4 Seasons,6.6
+s17,Rising Echo,Movie,Romance,Netflix,English,United States,2023,PG,144 min,8.3
+s18,The Journey,TV Show,Fantasy,JioHotstar,Hindi,India,2013,U,9 Seasons,8.3
+s19,Sacred River,TV Show,Action,Disney+,English,United States,2010,TV-MA,5 Seasons,8.4
+s20,Burning Bloom,TV Show,Mythology,Disney+,English,United States,2014,PG,4 Seasons,8.2
+s21,Crimson Verse,TV Show,Crime,Netflix,Spanish,United States,2023,PG,5 Seasons,9.2
+s22,Rising Journey,Movie,Horror,Disney+,English,United States,2011,TV-14,114 min,8.7
+s23,Broken Crown,TV Show,Mythology,JioHotstar,Tamil,India,2019,U/A 13+,2 Seasons,6.9
+s24,Silent Bloom,Movie,Action,ZEE5,Hindi,India,2020,U/A 13+,144 min,7.6
+s25,Frozen Empire,TV Show,Fantasy,JioHotstar,Telugu,India,2012,U/A 7+,8 Seasons,7.3
+s26,The Storm,Movie,Thriller,Prime Video,English,United States,2014,TV-14,112 min,6.4
+s27,Frozen Harbor,Movie,Animation,Sony LIV,Hindi,United States,2012,PG-13,92 min,8.6
+s28,Sacred Kingdom,Movie,Musical,Sony LIV,Hindi,India,2012,U,152 min,8.4
+s29,Broken Circle,Movie,Drama,Prime Video,English,India,2023,TV-MA,164 min,7.1
+s30,Crimson Storm,TV Show,Drama,Netflix,Korean,India,2009,TV-MA,4 Seasons,5.1
+s31,Sacred Journey,Movie,Adventure,Netflix,English,India,2024,R,162 min,
+s32,Crimson Harbor,TV Show,Action,Prime Video,English,United States,2016,PG,9 Seasons,5.3
+s33,Eternal Horizon,Movie,Mythology,Prime Video,English,India,2014,PG,170 min,5.6
+s34,Burning Echo,TV Show,Action,Prime Video,Telugu,United Kingdom,2015,U/A 13+,2 Seasons,8.1
+s35,Frozen Machine,Movie,Comedy,Sony LIV,Marathi,India,2021,TV-MA,110 min,7.0
+s36,Velvet Garden,Movie,Fantasy,ZEE5,Marathi,India,2018,U/A 16+,151 min,9.3
+s37,Golden Storm,Movie,Mythology,Netflix,English,United States,2016,A,90 min,6.8
+s38,Silent Storm,TV Show,Drama,Sony LIV,Marathi,India,2023,U/A 7+,6 Seasons,6.2
+s39,Velvet Whisper,TV Show,Comedy,Netflix,English,United States,2016,U,2 Seasons,6.5
+s40,Midnight Shadow,Movie,Fantasy,Sony LIV,Marathi,United States,2016,U/A 13+,164 min,6.2
+s41,Eternal Voyage,Movie,Mythology,Prime Video,English,India,2017,U/A 13+,165 min,6.2
+s42,The Bloom,TV Show,Fantasy,Netflix,Hindi,United States,2009,R,1 Seasons,6.1
+s43,Rising Circle,Movie,Musical,JioHotstar,English,United States,2021,A,169 min,8.0
+s44,Frozen Shadow,Movie,Musical,Prime Video,English,United States,2012,A,136 min,6.9
+s45,Eternal Mirage,Movie,Thriller,Netflix,Korean,United States,2020,U/A 13+,149 min,5.7
+s46,Royal Machine,Movie,Thriller,JioHotstar,Hindi,United States,2019,U/A 16+,127 min,6.6
+s47,Last Voyage,Movie,Animation,Netflix,English,India,2010,U,145 min,5.4
+s48,The Garden,Movie,Romance,Netflix,Hindi,United States,2009,TV-MA,135 min,8.8
+s49,Rising Empire,TV Show,Romance,Prime Video,Tamil,India,2020,U,6 Seasons,8.6
+s50,Midnight Voyage,TV Show,Mythology,ZEE5,Telugu,India,2021,U,9 Seasons,8.6
+s51,The Shadow,TV Show,Action,Sony LIV,Marathi,United States,2015,PG-13,2 Seasons,8.7
+s52,Royal Ember,Movie,Thriller,Sony LIV,Hindi,India,2008,U/A 7+,165 min,8.3
+s53,Rising Storm,TV Show,Mythology,Sony LIV,Hindi,India,2010,U/A 16+,9 Seasons,6.0
+s54,Silent Echo,TV Show,Animation,ZEE5,Hindi,India,2023,U/A 16+,7 Seasons,5.3
+s55,Shattered Empire,Movie,Drama,Prime Video,Hindi,India,2017,U/A 7+,164 min,8.0
+s56,Distant Harbor,Movie,Sci-Fi,ZEE5,Bengali,United Kingdom,2024,TV-MA,121 min,5.9
+s57,Distant Promise,TV Show,Musical,Netflix,Hindi,Spain,2008,A,5 Seasons,6.7
+s58,Sacred Storm,Movie,Horror,Prime Video,English,,2010,TV-MA,103 min,6.2
+s59,Rising Crown,TV Show,Drama,Netflix,English,Spain,2015,R,8 Seasons,6.8
+s60,Wild Horizon,Movie,Musical,ZEE5,Hindi,India,2019,PG,133 min,8.7
+s61,Eternal Storm,TV Show,Horror,Netflix,English,United States,2014,TV-14,1 Seasons,5.3
+s62,Broken Shadow,TV Show,Musical,JioHotstar,Tamil,India,2009,U/A 13+,5 Seasons,6.1
+s63,Frozen Signal,Movie,Drama,Disney+,Hindi,United States,2018,TV-MA,109 min,7.4
+s64,Velvet Empire,Movie,Animation,ZEE5,Bengali,India,2021,TV-MA,142 min,5.6
+s65,Last Bloom,Movie,Adventure,JioHotstar,Kannada,India,2017,U/A 16+,123 min,6.3
+s66,Golden Promise,TV Show,Thriller,Sony LIV,Hindi,India,2011,TV-MA,3 Seasons,6.0
+s67,Midnight Circle,TV Show,Thriller,Disney+,English,United States,2022,TV-MA,7 Seasons,5.4
+s68,Secret Crown,Movie,Documentary,Prime Video,Tamil,United States,2014,A,87 min,6.5
+s69,Sacred Voyage,Movie,Animation,Netflix,Korean,South Korea,2019,U/A 7+,101 min,6.2
+s70,Eternal Kingdom,Movie,Action,Prime Video,English,India,2022,R,140 min,9.3
+s71,Hidden Horizon,Movie,Thriller,JioHotstar,Hindi,India,2020,U/A 7+,152 min,9.1
+s72,Royal Shadow,TV Show,Drama,ZEE5,Bengali,India,2022,U,2 Seasons,7.8
+s73,Secret Verse,TV Show,Mythology,Disney+,English,United States,2016,TV-MA,9 Seasons,9.2
+s74,The Kingdom,Movie,Fantasy,Prime Video,English,India,2015,PG,161 min,7.8
+s75,Hidden Kingdom,Movie,Documentary,Prime Video,Tamil,United States,2015,U,155 min,5.9
+s76,Hidden Ember,TV Show,Documentary,ZEE5,Marathi,India,2010,U,5 Seasons,8.1
+s77,Sacred Promise,Movie,Thriller,ZEE5,Telugu,India,2020,U/A 16+,110 min,6.0
+s78,Velvet Echo,Movie,Crime,Prime Video,English,United States,2017,PG-13,98 min,9.0
+s79,The Mirage,TV Show,Action,Netflix,English,India,2012,U/A 13+,7 Seasons,6.7
+s80,Golden Machine,TV Show,Thriller,ZEE5,Hindi,United Kingdom,2011,R,2 Seasons,5.1
+s81,Distant Legacy,TV Show,Comedy,ZEE5,Hindi,India,2019,PG,6 Seasons,6.8
+s82,Frozen Garden,Movie,Musical,Netflix,Korean,United States,2014,R,133 min,5.9
+s83,Frozen Bloom,TV Show,Sci-Fi,Sony LIV,Hindi,India,2014,PG-13,6 Seasons,5.2
+s84,Crimson Bloom,Movie,Comedy,Netflix,Spanish,United States,2009,A,117 min,6.5
+s85,Velvet Tide,Movie,Comedy,Sony LIV,Hindi,India,2018,R,120 min,8.1
+s86,Secret Echo,TV Show,Action,JioHotstar,Kannada,India,2020,A,5 Seasons,8.6
+s87,Distant River,TV Show,Mythology,Prime Video,Tamil,United States,2018,U/A 16+,6 Seasons,6.7
+s88,Lost Echo,Movie,Fantasy,Prime Video,Hindi,United States,2010,PG-13,168 min,8.9
+s89,Broken Signal,Movie,Sci-Fi,Netflix,,Spain,2010,U/A 13+,111 min,6.0
+s90,Broken Garden,Movie,Romance,JioHotstar,Hindi,India,2015,A,153 min,8.2
+s91,Hidden Empire,Movie,Romance,Prime Video,Telugu,India,2013,PG,116 min,5.3
+s92,Hidden Tide,TV Show,Mythology,Disney+,English,United States,2024,U,9 Seasons,5.5
+s93,Eternal Whisper,TV Show,Comedy,JioHotstar,Hindi,India,2015,TV-14,8 Seasons,5.9
+s94,Velvet Storm,Movie,Mythology,Netflix,Korean,Spain,2013,U/A 7+,142 min,7.8
+s95,Lost Mirage,TV Show,Adventure,ZEE5,Tamil,India,2014,U,1 Seasons,8.6
+s96,Silent Journey,TV Show,Drama,JioHotstar,English,India,2013,U/A 7+,5 Seasons,6.8
+s97,Silent Tide,TV Show,Action,JioHotstar,Hindi,India,2012,A,9 Seasons,7.9
+s98,Secret Signal,TV Show,Drama,JioHotstar,English,United States,2017,PG,6 Seasons,7.8
+s99,Secret Legacy,TV Show,Documentary,JioHotstar,Hindi,India,2014,TV-14,1 Seasons,8.9
+s100,Midnight Tide,TV Show,Mythology,JioHotstar,English,India,2012,TV-14,1 Seasons,9.1
+s101,Eternal Legacy,Movie,Fantasy,ZEE5,Hindi,India,2012,PG-13,129 min,7.2
+s102,Wild Shadow,Movie,Crime,Prime Video,Telugu,United States,2009,TV-14,146 min,8.0
+s103,Velvet Journey,TV Show,Musical,Prime Video,Hindi,India,2015,U,7 Seasons,6.8
+s104,Midnight Whisper,Movie,Adventure,Sony LIV,English,India,2019,TV-MA,100 min,8.7
+s105,Burning Mirage,Movie,Sci-Fi,ZEE5,Telugu,India,2018,A,100 min,7.9
+s106,Sacred Harbor,Movie,Action,Disney+,English,United States,2021,R,134 min,7.0
+s107,Broken Promise,TV Show,Action,JioHotstar,Hindi,India,2022,R,3 Seasons,7.2
+s108,Wild Bloom,Movie,Fantasy,ZEE5,Hindi,India,2012,PG-13,95 min,7.9
+s109,Broken Journey,Movie,Action,Prime Video,Telugu,India,2010,U/A 13+,163 min,8.0
+s110,Distant Empire,TV Show,Romance,ZEE5,Telugu,United Kingdom,2010,U/A 16+,6 Seasons,7.6
+s111,Golden Crown,Movie,Action,Sony LIV,Marathi,India,2018,PG,132 min,8.9
+s112,Sacred Shadow,TV Show,Animation,Prime Video,Telugu,United Kingdom,2016,R,2 Seasons,7.4
+s113,Royal Tide,TV Show,Musical,Sony LIV,Hindi,India,2011,A,5 Seasons,6.7
+s114,Silent Harbor,Movie,Thriller,Disney+,English,India,2019,U,127 min,6.3
+s115,Lost Whisper,Movie,Action,Sony LIV,Hindi,India,2018,PG-13,85 min,7.3
+s116,Lost Kingdom,Movie,Drama,Netflix,English,United States,2015,U/A 7+,163 min,7.3
+s117,Midnight Journey,Movie,Horror,Sony LIV,Marathi,India,2017,U/A 13+,160 min,5.1
+s118,Midnight Ember,TV Show,Mythology,Prime Video,English,United Kingdom,2022,U,2 Seasons,5.2
+s119,Rising Whisper,TV Show,Action,Sony LIV,Tamil,India,2022,TV-MA,9 Seasons,5.1
+s120,Crimson Empire,Movie,Documentary,Prime Video,English,India,2009,TV-MA,98 min,7.8
+s121,Eternal Promise,TV Show,Romance,JioHotstar,Tamil,United States,2013,R,9 Seasons,8.1
+s122,Last Whisper,Movie,Animation,Netflix,English,United States,2021,A,144 min,8.1
+s123,Last Garden,TV Show,Animation,Disney+,Tamil,India,2021,U/A 7+,9 Seasons,8.9
+s124,Golden Bloom,Movie,Horror,Netflix,English,United States,2015,TV-14,110 min,6.1
+s125,Sacred Verse,TV Show,Drama,ZEE5,Bengali,India,2023,U/A 16+,8 Seasons,7.5
+s126,Shattered Legacy,TV Show,Action,Disney+,English,United States,2020,TV-14,2 Seasons,9.1
+s127,Lost Empire,TV Show,Adventure,Disney+,Hindi,United States,2008,U/A 7+,1 Seasons,8.2
+s128,Silent Verse,TV Show,Documentary,Netflix,English,United States,2019,U/A 7+,4 Seasons,5.1
+s129,Broken Empire,Movie,Comedy,ZEE5,Bengali,India,2017,A,146 min,6.4
+s130,Eternal Shadow,Movie,Adventure,JioHotstar,English,United States,2019,TV-14,117 min,7.2
+s131,The Signal,TV Show,Fantasy,Disney+,Hindi,United States,2008,U,7 Seasons,7.4
+s132,Golden Signal,TV Show,Drama,Prime Video,Hindi,United States,2010,U,5 Seasons,5.0
+s133,Shattered River,Movie,Musical,JioHotstar,Telugu,India,2013,U/A 13+,148 min,6.2
+s134,Golden Horizon,TV Show,Animation,Prime Video,Tamil,India,2015,TV-MA,8 Seasons,8.5
+s135,Silent Signal,Movie,Animation,ZEE5,Hindi,India,2011,A,136 min,6.9
+s136,Hidden Harbor,Movie,Action,Sony LIV,Hindi,India,2020,TV-14,165 min,7.8
+s137,Distant Ember,Movie,Fantasy,Disney+,Hindi,United States,2024,R,104 min,8.0
+s138,Distant Tide,Movie,Adventure,Disney+,English,United States,2012,A,127 min,8.3
+s139,Wild Mirage,Movie,Fantasy,Sony LIV,Hindi,India,2012,U/A 16+,116 min,6.1
+s140,Crimson Crown,TV Show,Action,ZEE5,Marathi,India,2013,A,2 Seasons,6.9
+s141,Distant Shadow,Movie,Drama,Prime Video,English,India,2011,U/A 16+,120 min,7.2
+s142,Last Mirage,Movie,Adventure,ZEE5,Hindi,India,2008,PG-13,103 min,8.1
+s143,Shattered Whisper,TV Show,Animation,Sony LIV,Hindi,India,2021,PG-13,4 Seasons,6.4
+s144,Burning Verse,TV Show,Adventure,ZEE5,Tamil,India,2021,PG-13,4 Seasons,7.1
+s145,Golden Tide,TV Show,Horror,Netflix,Korean,United States,2021,R,9 Seasons,9.0
+s146,Crimson Voyage,Movie,Horror,Netflix,English,India,2014,TV-MA,105 min,5.9
+s147,Wild Signal,Movie,Adventure,JioHotstar,Kannada,India,2019,U/A 13+,151 min,6.7
+s148,Last Storm,TV Show,Documentary,Netflix,English,United States,2019,PG-13,1 Seasons,9.0
+s149,Broken Whisper,TV Show,Romance,ZEE5,Tamil,United Kingdom,2019,TV-MA,5 Seasons,9.3
+s150,Crimson Echo,Movie,Animation,JioHotstar,Telugu,India,2013,U/A 13+,101 min,6.6
+s151,Eternal Circle,TV Show,Animation,ZEE5,Hindi,India,2021,PG,8 Seasons,8.4
+s152,Last Signal,Movie,Animation,Prime Video,English,United States,2020,A,172 min,6.6
+s153,Secret Mirage,Movie,Animation,ZEE5,Hindi,India,2023,U/A 13+,147 min,9.1
+s154,Shattered Kingdom,Movie,Animation,JioHotstar,Hindi,United States,2018,A,102 min,6.1
+s155,Burning Circle,Movie,Action,Netflix,Hindi,India,2015,U/A 7+,108 min,7.9
+s156,Rising Verse,TV Show,Thriller,Sony LIV,Hindi,India,2017,R,4 Seasons,8.0
+s157,Rising Harbor,Movie,Action,Netflix,Korean,United States,2016,U/A 13+,138 min,7.4
+s158,Shattered Echo,Movie,Animation,ZEE5,Hindi,India,2018,PG-13,144 min,6.8
+s159,Velvet Shadow,Movie,Animation,ZEE5,Tamil,United Kingdom,2019,U/A 7+,166 min,7.2
+s160,Secret Tide,TV Show,Action,JioHotstar,Hindi,United States,2012,PG,1 Seasons,6.5
+s161,Secret Machine,Movie,Documentary,Sony LIV,Hindi,India,2014,A,121 min,6.3
+s162,Crimson Tide,Movie,Sci-Fi,JioHotstar,English,India,2024,PG,119 min,8.1
+s163,Royal Throne,Movie,Drama,Prime Video,English,United States,2010,U,90 min,5.8
+s164,Royal Mirage,TV Show,Documentary,JioHotstar,Tamil,India,2009,TV-14,9 Seasons,8.9
+s165,Golden Shadow,Movie,Documentary,Netflix,Korean,Spain,2022,U,165 min,6.6
+s166,Lost Machine,TV Show,Drama,Prime Video,Hindi,India,2016,U,5 Seasons,7.2
+s167,Shattered Verse,Movie,Documentary,Sony LIV,Hindi,India,2011,PG-13,138 min,7.6
+s168,Royal Horizon,TV Show,Comedy,ZEE5,Tamil,India,2023,U/A 13+,7 Seasons,7.8
+s169,Crimson Horizon,Movie,Action,JioHotstar,Telugu,India,2011,TV-14,96 min,6.1
+s170,Midnight Bloom,TV Show,Mythology,ZEE5,Hindi,India,2009,R,6 Seasons,7.0
+s171,The Tide,TV Show,Animation,Disney+,Hindi,United States,2009,A,1 Seasons,6.4
+s172,Frozen Throne,Movie,Adventure,Sony LIV,Hindi,India,2023,U/A 13+,162 min,9.3
+s173,Burning Harbor,Movie,Romance,Netflix,Korean,India,2013,A,165 min,6.2
+s174,Midnight Mirage,TV Show,Musical,Sony LIV,Hindi,India,2018,U/A 16+,1 Seasons,6.7
+s175,Eternal Verse,Movie,Drama,ZEE5,Hindi,India,2015,U/A 13+,142 min,7.6
+s176,Midnight Storm,Movie,Musical,Netflix,Korean,India,2012,R,158 min,6.5
+s177,Hidden Garden,Movie,Crime,Netflix,English,United States,2023,U/A 16+,133 min,9.1
+s178,Royal Promise,TV Show,Fantasy,Sony LIV,English,India,2020,U/A 16+,8 Seasons,6.8
+s179,Rising Voyage,TV Show,Crime,Sony LIV,Hindi,India,2024,U/A 7+,6 Seasons,5.8
+s180,Sacred Empire,Movie,Thriller,ZEE5,Hindi,United Kingdom,2019,PG,136 min,8.8
+s181,The River,TV Show,Romance,Disney+,English,United States,2010,U,3 Seasons,5.9
+s182,Broken Harbor,Movie,Mythology,Sony LIV,Hindi,India,2014,U/A 13+,118 min,6.1
+s183,Silent Kingdom,Movie,Drama,Netflix,English,United States,2013,R,133 min,7.1
+s184,Wild Throne,TV Show,Thriller,Netflix,Hindi,Spain,2020,TV-MA,2 Seasons,6.7
+s185,Hidden Legacy,TV Show,Drama,JioHotstar,Kannada,United States,2019,U,4 Seasons,9.0
+s186,Rising Shadow,TV Show,Comedy,Netflix,English,South Korea,2009,U/A 16+,5 Seasons,8.0
+s187,Broken Echo,Movie,Horror,Disney+,English,United States,2022,PG,168 min,7.1
+s188,The Harbor,Movie,Adventure,Prime Video,Telugu,India,2012,U/A 13+,171 min,9.1
+s189,Distant Horizon,Movie,Documentary,Prime Video,Telugu,India,2019,R,102 min,9.3
+s190,Wild Whisper,TV Show,Adventure,Disney+,English,India,2023,TV-MA,2 Seasons,8.9
+s191,Secret Whisper,TV Show,Action,JioHotstar,Hindi,India,2016,A,7 Seasons,6.5
+s192,Distant Echo,Movie,Comedy,Prime Video,English,India,2011,U/A 16+,125 min,7.5
+s193,Secret Storm,Movie,Thriller,Disney+,Tamil,United States,2014,A,131 min,6.8
+s194,Sacred Machine,Movie,Fantasy,Prime Video,English,United States,2017,TV-MA,103 min,6.3
+s195,Last Throne,Movie,Action,Disney+,English,United States,2021,U/A 16+,112 min,8.1
+s196,Last Legacy,TV Show,Thriller,Prime Video,English,India,2010,U/A 16+,8 Seasons,7.6
+s197,Lost Voyage,Movie,Mythology,Prime Video,English,United States,2024,R,137 min,5.4
+s198,Golden Throne,TV Show,Musical,JioHotstar,Kannada,India,2023,PG,3 Seasons,7.5
+s199,Silent Horizon,Movie,Horror,Netflix,Korean,South Korea,2022,PG,151 min,8.4
+s200,Broken Bloom,Movie,Sci-Fi,JioHotstar,Telugu,India,2009,TV-MA,122 min,5.6
+s201,Royal Kingdom,TV Show,Drama,Prime Video,English,India,2015,U/A 16+,3 Seasons,6.2
+s202,Hidden Verse,TV Show,Sci-Fi,Sony LIV,Hindi,India,2022,U/A 13+,9 Seasons,5.2
+s203,Broken Horizon,Movie,Comedy,Netflix,English,United States,2024,TV-14,120 min,6.0
+s204,Golden Kingdom,Movie,Animation,Prime Video,English,India,2022,TV-14,135 min,7.3
+s205,Wild Crown,TV Show,Thriller,JioHotstar,English,India,2009,TV-14,6 Seasons,8.5
+s206,Frozen Whisper,TV Show,Musical,Disney+,English,United States,2009,PG,6 Seasons,5.5
+s207,Sacred Ember,Movie,Drama,Prime Video,English,India,2021,PG-13,110 min,8.4
+s208,Velvet Horizon,TV Show,Romance,JioHotstar,Hindi,India,2009,U/A 16+,1 Seasons,9.2
+s209,Shattered Circle,Movie,Action,Disney+,English,United States,2019,A,167 min,9.0
+s210,Royal Garden,Movie,Musical,Sony LIV,Hindi,India,2015,U/A 16+,96 min,7.9
+s211,Rising Garden,Movie,Drama,Prime Video,English,United States,2019,TV-MA,143 min,7.4
+s212,Hidden Machine,Movie,Fantasy,Sony LIV,Hindi,India,2019,U/A 16+,105 min,6.3
+s213,Broken Voyage,Movie,Thriller,Netflix,Spanish,India,2010,U/A 13+,162 min,6.8
+s214,Sacred Horizon,Movie,Adventure,ZEE5,Bengali,United Kingdom,2014,R,163 min,6.2
+s215,Broken Kingdom,TV Show,Documentary,ZEE5,Bengali,India,2012,R,7 Seasons,6.7
+s216,Distant Garden,Movie,Adventure,Sony LIV,Hindi,India,2016,TV-MA,164 min,7.4
+s217,Shattered Crown,TV Show,Crime,JioHotstar,Hindi,United States,2008,PG,8 Seasons,6.4
+s218,Secret Kingdom,TV Show,Drama,Sony LIV,Hindi,India,2018,R,4 Seasons,6.3
+s219,Sacred Bloom,TV Show,Animation,Sony LIV,Hindi,India,2021,U,9 Seasons,7.6
+s220,Silent Voyage,Movie,Thriller,Disney+,English,United States,2008,PG-13,171 min,7.9
+s221,Distant Mirage,Movie,Crime,Sony LIV,Hindi,India,2014,U/A 7+,138 min,5.8
+s222,Sacred Legacy,Movie,Comedy,Disney+,Hindi,United States,2010,PG,124 min,8.6
+s223,Sacred Garden,TV Show,Musical,Sony LIV,Hindi,India,2021,U/A 16+,3 Seasons,6.8
+s224,Shattered Tide,TV Show,Animation,Netflix,Korean,India,2011,U,6 Seasons,8.5
+s225,Burning Horizon,TV Show,Crime,Disney+,English,United States,2008,U/A 13+,5 Seasons,7.2
+s226,Shattered Journey,Movie,Documentary,Sony LIV,Marathi,India,2024,TV-MA,103 min,8.3
+s227,Sacred Echo,Movie,Musical,Netflix,Hindi,United States,2010,U,106 min,7.9
+s228,Hidden River,TV Show,Romance,ZEE5,Hindi,India,2018,U/A 7+,3 Seasons,8.8
+s229,Hidden Crown,Movie,Crime,Sony LIV,Marathi,India,2014,U,142 min,7.7
+s230,Eternal Signal,Movie,Crime,Prime Video,English,United Kingdom,2013,U/A 7+,160 min,6.1
+s231,Eternal Crown,TV Show,Adventure,JioHotstar,Telugu,India,2015,U/A 16+,7 Seasons,5.4
+s232,Royal River,Movie,Comedy,Prime Video,English,United Kingdom,2013,PG,85 min,6.8
+s233,Royal Whisper,TV Show,Documentary,Netflix,English,United States,2021,U/A 16+,6 Seasons,6.9
+s234,Royal Empire,TV Show,Fantasy,Disney+,English,India,2018,U/A 16+,3 Seasons,5.7
+s235,Eternal Echo,Movie,Fantasy,Disney+,English,India,2020,U/A 13+,133 min,9.1
+s236,Frozen Circle,Movie,Thriller,Disney+,English,United States,2022,U/A 13+,160 min,8.8
+s237,Burning Kingdom,TV Show,Animation,Netflix,Korean,United States,2010,U,9 Seasons,6.7
+s238,Crimson Ember,TV Show,Comedy,Netflix,English,Spain,2015,TV-MA,6 Seasons,8.3
+s239,Midnight Verse,Movie,Documentary,Prime Video,English,India,2017,R,96 min,8.4
+s240,Frozen Ember,TV Show,Mythology,ZEE5,Tamil,India,2012,PG-13,5 Seasons,5.1
+s241,Frozen Tide,TV Show,Comedy,ZEE5,Hindi,India,2015,TV-14,7 Seasons,8.2
+s242,Velvet Legacy,TV Show,Documentary,ZEE5,Hindi,India,2020,PG-13,1 Seasons,8.2
+s243,Hidden Throne,Movie,Sci-Fi,Sony LIV,Marathi,India,2013,PG-13,157 min,7.9
+s244,Shattered Mirage,Movie,Adventure,Sony LIV,Hindi,India,2008,U/A 7+,99 min,5.2
+s245,Silent River,Movie,Documentary,Disney+,English,United States,2019,TV-MA,96 min,8.2
+s246,Crimson Signal,TV Show,Animation,ZEE5,Telugu,United Kingdom,2024,U/A 13+,1 Seasons,7.2
+s247,Royal Legacy,Movie,Mythology,Prime Video,Hindi,India,2016,U/A 16+,107 min,9.2
+s248,Eternal Empire,Movie,Action,Prime Video,Tamil,India,2021,R,96 min,6.0
+s249,Frozen Verse,Movie,Romance,Prime Video,English,India,2022,TV-14,102 min,7.5
+s250,Distant Crown,TV Show,Musical,Disney+,English,India,2011,U,9 Seasons,6.6
+s11,Royal Storm,Movie,Action,JioHotstar,English,United States,2022,A,136 min,8.1
+s124,Golden Bloom,Movie,Horror,Netflix,English,United States,2015,TV-14,110 min,6.1
